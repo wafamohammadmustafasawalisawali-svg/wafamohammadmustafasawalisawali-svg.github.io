@@ -1,0 +1,78 @@
+/* Page */
+body {
+    font-family: Georgia, serif;
+    color: #222;
+    background: #faf9f7;
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 4em 1.5em;
+    line-height: 1.6;
+}
+
+/* Title */
+h1 {
+    font-size: 2.2em;
+    font-weight: normal;
+    letter-spacing: 0.02em;
+    text-align: center;
+    margin-bottom: 2em;
+}
+
+/* Card: starts faded and shifted down */
+.card {
+    background: white;
+    border: 1px solid #e8e6e1;
+    border-radius: 10px;
+    padding: 2.5em 2em;
+    margin-bottom: 20vh;
+    min-height: 35vh;
+    /* center the text vertically */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    opacity: 0.15;
+    transform: translateY(20px);
+    transition: opacity 0.6s, transform 0.6s;
+}
+
+/* Added by script.js when the card is on screen */
+.card.visible {
+    opacity: 1;
+    transform: none;
+}
+
+/* Monument image */
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 1.5em;
+}
+
+/* Monument name */
+.card h2 {
+    font-weight: normal;
+    font-size: 1.6em;
+    margin: 0 0 0.3em;
+}
+
+/* Monument type */
+.card p {
+    margin: 0;
+    color: #888;
+    font-family: sans-serif;
+    font-size: 0.8em;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+}
+
+/* Short description: normal text instead of small capitals */
+.card p.description {
+    margin-top: 1em;
+    color: #444;
+    font-family: Georgia, serif;
+    font-size: 1em;
+    text-transform: none;
+    letter-spacing: normal;
+}

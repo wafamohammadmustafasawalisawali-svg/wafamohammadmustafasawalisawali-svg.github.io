@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Cattedrale di Palermo",
+        "type": "Church",
+        "unesco": true,
+        "year": 1185
+    },
+    {
+        "name": "Palazzo della Zisa",
+        "type": "Palace",
+        "unesco": true,
+        "year": 1165
+    },
+    {
+        "name": "Teatro Massimo",
+        "type": "Theatre",
+        "unesco": false,
+        "year": 1897
+    },
+    {
+        "name": "San Giovanni degli Eremiti",
+        "type": "Church",
+        "unesco": true,
+        "year": 1136
+    }
+]
